@@ -1,0 +1,269 @@
+issue_key,summary,sprint_id,team,story_points,status,added_at,completed_at
+ORDERS-1001,Fix race condition in inventory reservation,ORDERS-S01,Orders-Eng,2,Done,2025-09-01,2025-09-06
+ORDERS-1002,Add idempotency key to checkout API (part 2),ORDERS-S01,Orders-Eng,2,Done,2025-08-28,2025-09-03
+ORDERS-1003,Backfill missing tax_class on legacy orders (part 3),ORDERS-S01,Orders-Eng,1,Done,2025-08-28,2025-09-13
+ORDERS-1004,Migrate order history to v3 schema - polish,ORDERS-S01,Orders-Eng,13,Done,2025-08-28,2025-09-03
+ORDERS-1005,Add idempotency key to checkout API - polish,ORDERS-S01,Orders-Eng,8,Done,2025-08-30,2025-09-08
+ORDERS-1006,Wire up shipping rate cache - polish,ORDERS-S01,Orders-Eng,2,Done,2025-08-30,2025-09-12
+ORDERS-1007,Improve tracing on checkout-api (part 3),ORDERS-S01,Orders-Eng,2,Done,2025-08-29,2025-09-07
+ORDERS-1008,Add idempotency key to checkout API,ORDERS-S01,Orders-Eng,2,Done,2025-09-01,2025-09-07
+ORDERS-1009,Migrate order history to v3 schema - follow up,ORDERS-S01,Orders-Eng,8,Done,2025-08-30,2025-09-08
+ORDERS-1010,Add idempotency key to checkout API (part 4),ORDERS-S01,Orders-Eng,5,Done,2025-08-27,2025-09-13
+ORDERS-1011,Backfill missing tax_class on legacy orders - follow up,ORDERS-S01,Orders-Eng,5,Done,2025-08-31,2025-09-07
+ORDERS-1012,Add retries to payment authorization,ORDERS-S01,Orders-Eng,1,Done,2025-08-31,2025-09-08
+ORDERS-1013,Fix race condition in inventory reservation - polish,ORDERS-S01,Orders-Eng,5,Done,2025-08-28,2025-09-08
+ORDERS-1014,Migrate order history to v3 schema - follow up [added mid-sprint],ORDERS-S01,Orders-Eng,3,Done,2025-09-12,2025-09-07
+ORDERS-1015,Fix race condition in inventory reservation - polish [added mid-sprint],ORDERS-S01,Orders-Eng,5,In Progress,2025-09-08,
+ORDERS-1016,Add retries to payment authorization,ORDERS-S02,Orders-Eng,1,Done,2025-09-15,2025-09-19
+ORDERS-1017,Backfill missing tax_class on legacy orders,ORDERS-S02,Orders-Eng,8,Done,2025-09-12,2025-09-24
+ORDERS-1018,Reduce N+1 queries in order list - follow up,ORDERS-S02,Orders-Eng,2,To Do,2025-09-10,
+ORDERS-1019,Wire up shipping rate cache (part 4),ORDERS-S02,Orders-Eng,8,Done,2025-09-14,2025-09-28
+ORDERS-1020,Backfill missing tax_class on legacy orders (part 4),ORDERS-S02,Orders-Eng,2,Done,2025-09-10,2025-09-27
+ORDERS-1021,Backfill missing tax_class on legacy orders - follow up,ORDERS-S02,Orders-Eng,3,Done,2025-09-13,2025-09-25
+ORDERS-1022,Wire up shipping rate cache,ORDERS-S02,Orders-Eng,13,Done,2025-09-15,2025-09-22
+ORDERS-1023,Surface partial-shipment status in UI (part 2),ORDERS-S02,Orders-Eng,5,In Progress,2025-09-11,
+ORDERS-1024,Migrate order history to v3 schema - polish,ORDERS-S02,Orders-Eng,3,Done,2025-09-10,2025-09-25
+ORDERS-1025,Wire up shipping rate cache - follow up [added mid-sprint],ORDERS-S02,Orders-Eng,2,To Do,2025-09-24,
+ORDERS-1026,Fix race condition in inventory reservation - follow up [added mid-sprint],ORDERS-S02,Orders-Eng,3,Done,2025-09-24,2025-09-20
+ORDERS-1027,Fix race condition in inventory reservation [added mid-sprint],ORDERS-S02,Orders-Eng,1,Done,2025-09-25,2025-09-26
+ORDERS-1028,Reduce N+1 queries in order list (part 2) [added mid-sprint],ORDERS-S02,Orders-Eng,1,Done,2025-09-19,2025-09-17
+ORDERS-1029,Improve tracing on checkout-api - polish,ORDERS-S03,Orders-Eng,13,Done,2025-09-28,2025-10-12
+ORDERS-1030,Add idempotency key to checkout API - polish,ORDERS-S03,Orders-Eng,5,Done,2025-09-26,2025-10-04
+ORDERS-1031,Refactor cart pricing engine,ORDERS-S03,Orders-Eng,8,Done,2025-09-26,2025-10-12
+ORDERS-1032,Fix race condition in inventory reservation (part 2),ORDERS-S03,Orders-Eng,1,Done,2025-09-26,2025-10-02
+ORDERS-1033,Surface partial-shipment status in UI,ORDERS-S03,Orders-Eng,13,Done,2025-09-28,2025-10-05
+ORDERS-1034,Backfill missing tax_class on legacy orders,ORDERS-S03,Orders-Eng,13,Done,2025-09-25,2025-10-11
+ORDERS-1035,Fix race condition in inventory reservation [added mid-sprint],ORDERS-S03,Orders-Eng,2,Done,2025-10-02,2025-10-08
+ORDERS-1036,Wire up shipping rate cache - follow up [added mid-sprint],ORDERS-S03,Orders-Eng,2,Done,2025-10-06,2025-10-07
+ORDERS-1037,Backfill missing tax_class on legacy orders - polish [added mid-sprint],ORDERS-S03,Orders-Eng,3,To Do,2025-10-11,
+ORDERS-1038,Improve tracing on checkout-api [added mid-sprint],ORDERS-S03,Orders-Eng,2,Done,2025-10-03,2025-10-01
+ORDERS-1039,Backfill missing tax_class on legacy orders (part 4),ORDERS-S04,Orders-Eng,8,Done,2025-10-13,2025-10-22
+ORDERS-1040,Add idempotency key to checkout API,ORDERS-S04,Orders-Eng,1,Done,2025-10-09,2025-10-17
+ORDERS-1041,Fix race condition in inventory reservation,ORDERS-S04,Orders-Eng,5,Done,2025-10-10,2025-10-24
+ORDERS-1042,Backfill missing tax_class on legacy orders - follow up,ORDERS-S04,Orders-Eng,2,Done,2025-10-10,2025-10-24
+ORDERS-1043,Wire up shipping rate cache (part 3),ORDERS-S04,Orders-Eng,5,Done,2025-10-08,2025-10-18
+ORDERS-1044,Refactor cart pricing engine,ORDERS-S04,Orders-Eng,5,Done,2025-10-10,2025-10-16
+ORDERS-1045,Migrate order history to v3 schema,ORDERS-S04,Orders-Eng,2,Done,2025-10-09,2025-10-19
+ORDERS-1046,Backfill missing tax_class on legacy orders - follow up,ORDERS-S04,Orders-Eng,5,Done,2025-10-11,2025-10-22
+ORDERS-1047,Add idempotency key to checkout API - follow up,ORDERS-S04,Orders-Eng,1,Done,2025-10-08,2025-10-19
+ORDERS-1048,Wire up shipping rate cache (part 3),ORDERS-S04,Orders-Eng,2,Done,2025-10-13,2025-10-17
+ORDERS-1049,Backfill missing tax_class on legacy orders - follow up,ORDERS-S04,Orders-Eng,8,Done,2025-10-12,2025-10-19
+ORDERS-1050,Refactor cart pricing engine - follow up,ORDERS-S04,Orders-Eng,1,Done,2025-10-13,2025-10-19
+ORDERS-1051,Surface partial-shipment status in UI - polish,ORDERS-S04,Orders-Eng,3,In Progress,2025-10-08,
+ORDERS-1052,Migrate order history to v3 schema,ORDERS-S04,Orders-Eng,1,Done,2025-10-13,2025-10-26
+ORDERS-1053,Migrate order history to v3 schema - follow up,ORDERS-S04,Orders-Eng,8,Done,2025-10-09,2025-10-21
+ORDERS-1054,Fix race condition in inventory reservation [added mid-sprint],ORDERS-S04,Orders-Eng,3,In Progress,2025-10-14,
+ORDERS-1055,Improve tracing on checkout-api (part 4) [added mid-sprint],ORDERS-S04,Orders-Eng,3,In Progress,2025-10-22,
+ORDERS-1056,Add retries to payment authorization (part 2) [added mid-sprint],ORDERS-S04,Orders-Eng,2,To Do,2025-10-16,
+ORDERS-1057,Fix race condition in inventory reservation (part 3) [added mid-sprint],ORDERS-S04,Orders-Eng,3,To Do,2025-10-20,
+ORDERS-1058,Fix race condition in inventory reservation - polish,ORDERS-S05,Orders-Eng,2,Done,2025-10-24,2025-11-05
+ORDERS-1059,Fix race condition in inventory reservation (part 2),ORDERS-S05,Orders-Eng,8,Done,2025-10-25,2025-11-01
+ORDERS-1060,Wire up shipping rate cache - polish,ORDERS-S05,Orders-Eng,8,Done,2025-10-25,2025-10-30
+ORDERS-1061,Migrate order history to v3 schema - follow up,ORDERS-S05,Orders-Eng,8,Done,2025-10-27,2025-11-02
+ORDERS-1062,Reduce N+1 queries in order list,ORDERS-S05,Orders-Eng,1,Done,2025-10-27,2025-11-03
+ORDERS-1063,Add retries to payment authorization (part 2),ORDERS-S05,Orders-Eng,8,Done,2025-10-23,2025-10-29
+ORDERS-1064,Reduce N+1 queries in order list - follow up,ORDERS-S05,Orders-Eng,8,Done,2025-10-24,2025-11-08
+ORDERS-1065,Add retries to payment authorization - polish,ORDERS-S05,Orders-Eng,2,To Do,2025-10-22,
+ORDERS-1066,Add retries to payment authorization (part 4),ORDERS-S05,Orders-Eng,5,Done,2025-10-23,2025-11-04
+ORDERS-1067,Wire up shipping rate cache (part 3),ORDERS-S05,Orders-Eng,5,Done,2025-10-24,2025-10-29
+ORDERS-1068,Surface partial-shipment status in UI - polish [added mid-sprint],ORDERS-S05,Orders-Eng,3,Done,2025-11-06,2025-11-03
+ORDERS-1069,Migrate order history to v3 schema [added mid-sprint],ORDERS-S05,Orders-Eng,2,Done,2025-11-05,2025-11-09
+ORDERS-1070,Reduce N+1 queries in order list (part 2) [added mid-sprint],ORDERS-S05,Orders-Eng,3,Done,2025-11-05,2025-11-07
+ORDERS-1071,Refactor cart pricing engine (part 2),ORDERS-S06,Orders-Eng,5,Done,2025-11-09,2025-11-14
+ORDERS-1072,Surface partial-shipment status in UI (part 3),ORDERS-S06,Orders-Eng,13,Done,2025-11-06,2025-11-13
+ORDERS-1073,Refactor cart pricing engine - polish,ORDERS-S06,Orders-Eng,8,Done,2025-11-07,2025-11-14
+ORDERS-1074,Backfill missing tax_class on legacy orders,ORDERS-S06,Orders-Eng,5,Done,2025-11-09,2025-11-23
+ORDERS-1075,Backfill missing tax_class on legacy orders - follow up,ORDERS-S06,Orders-Eng,5,Done,2025-11-10,2025-11-19
+ORDERS-1076,Add retries to payment authorization - polish,ORDERS-S06,Orders-Eng,13,Done,2025-11-06,2025-11-20
+ORDERS-1077,Wire up shipping rate cache - follow up,ORDERS-S06,Orders-Eng,3,Done,2025-11-05,2025-11-19
+ORDERS-1078,Surface partial-shipment status in UI - follow up [added mid-sprint],ORDERS-S06,Orders-Eng,5,Done,2025-11-18,2025-11-16
+ORDERS-1079,Add idempotency key to checkout API (part 2) [added mid-sprint],ORDERS-S06,Orders-Eng,2,Done,2025-11-15,2025-11-20
+ORDERS-1080,Fix race condition in inventory reservation - polish [added mid-sprint],ORDERS-S06,Orders-Eng,2,Done,2025-11-17,2025-11-23
+ORDERS-1081,Fix race condition in inventory reservation - polish,ORDERS-S07,Orders-Eng,8,Done,2025-11-20,2025-11-26
+ORDERS-1082,Reduce N+1 queries in order list - polish,ORDERS-S07,Orders-Eng,1,Done,2025-11-20,2025-11-26
+ORDERS-1083,Improve tracing on checkout-api - polish,ORDERS-S07,Orders-Eng,8,Done,2025-11-20,2025-12-04
+ORDERS-1084,Add retries to payment authorization - polish,ORDERS-S07,Orders-Eng,5,Done,2025-11-22,2025-11-26
+ORDERS-1085,Backfill missing tax_class on legacy orders - polish,ORDERS-S07,Orders-Eng,3,To Do,2025-11-21,
+ORDERS-1086,Surface partial-shipment status in UI,ORDERS-S07,Orders-Eng,1,Done,2025-11-24,2025-11-28
+ORDERS-1087,Reduce N+1 queries in order list - polish,ORDERS-S07,Orders-Eng,5,Done,2025-11-21,2025-12-03
+ORDERS-1088,Surface partial-shipment status in UI,ORDERS-S07,Orders-Eng,5,Done,2025-11-21,2025-11-27
+ORDERS-1089,Refactor cart pricing engine (part 2),ORDERS-S07,Orders-Eng,8,Done,2025-11-23,2025-12-06
+ORDERS-1090,Migrate order history to v3 schema,ORDERS-S07,Orders-Eng,5,Done,2025-11-24,2025-11-29
+ORDERS-1091,Reduce N+1 queries in order list [added mid-sprint],ORDERS-S07,Orders-Eng,5,Done,2025-11-28,2025-11-30
+ORDERS-1092,Wire up shipping rate cache - polish [added mid-sprint],ORDERS-S07,Orders-Eng,2,Done,2025-11-29,2025-11-26
+ORDERS-1093,Fix race condition in inventory reservation - follow up,ORDERS-S08,Orders-Eng,5,Done,2025-12-08,2025-12-20
+ORDERS-1094,Backfill missing tax_class on legacy orders - follow up,ORDERS-S08,Orders-Eng,2,Done,2025-12-04,2025-12-15
+ORDERS-1095,Add retries to payment authorization,ORDERS-S08,Orders-Eng,2,Done,2025-12-04,2025-12-10
+ORDERS-1096,Migrate order history to v3 schema (part 3),ORDERS-S08,Orders-Eng,8,Done,2025-12-06,2025-12-17
+ORDERS-1097,Surface partial-shipment status in UI - polish,ORDERS-S08,Orders-Eng,5,Done,2025-12-04,2025-12-18
+ORDERS-1098,Wire up shipping rate cache (part 3),ORDERS-S08,Orders-Eng,5,Done,2025-12-06,2025-12-11
+ORDERS-1099,Reduce N+1 queries in order list - polish,ORDERS-S08,Orders-Eng,13,Done,2025-12-04,2025-12-16
+ORDERS-1100,Wire up shipping rate cache - follow up,ORDERS-S08,Orders-Eng,8,Done,2025-12-07,2025-12-15
+ORDERS-1101,Backfill missing tax_class on legacy orders [added mid-sprint],ORDERS-S08,Orders-Eng,5,To Do,2025-12-20,
+ORDERS-1102,Fix race condition in inventory reservation - polish [added mid-sprint],ORDERS-S08,Orders-Eng,2,Done,2025-12-20,2025-12-18
+ORDERS-1103,Wire up shipping rate cache - polish,ORDERS-S09,Orders-Eng,13,Done,2025-12-19,2025-12-25
+ORDERS-1104,Surface partial-shipment status in UI - follow up,ORDERS-S09,Orders-Eng,5,Done,2025-12-20,2025-12-29
+ORDERS-1105,Surface partial-shipment status in UI - follow up,ORDERS-S09,Orders-Eng,8,Done,2025-12-17,2025-12-29
+ORDERS-1106,Reduce N+1 queries in order list (part 2),ORDERS-S09,Orders-Eng,5,Done,2025-12-21,2025-12-27
+ORDERS-1107,Improve tracing on checkout-api - follow up,ORDERS-S09,Orders-Eng,5,Done,2025-12-21,2025-12-28
+ORDERS-1108,Migrate order history to v3 schema,ORDERS-S09,Orders-Eng,2,Done,2025-12-21,2025-12-29
+ORDERS-1109,Backfill missing tax_class on legacy orders (part 3),ORDERS-S09,Orders-Eng,3,Done,2025-12-20,2025-12-24
+ORDERS-1110,Wire up shipping rate cache - polish,ORDERS-S09,Orders-Eng,13,Done,2025-12-22,2026-01-02
+ORDERS-1111,Wire up shipping rate cache [added mid-sprint],ORDERS-S09,Orders-Eng,3,Done,2025-12-28,2025-12-24
+ORDERS-1112,Refactor cart pricing engine (part 2) [added mid-sprint],ORDERS-S09,Orders-Eng,1,Done,2025-12-29,2026-01-02
+ORDERS-1113,Add idempotency key to checkout API - polish [added mid-sprint],ORDERS-S09,Orders-Eng,5,Done,2025-12-27,2025-12-27
+ORDERS-1114,Wire up shipping rate cache - polish,ORDERS-S10,Orders-Eng,5,Done,2026-01-01,2026-01-14
+ORDERS-1115,Add idempotency key to checkout API (part 2),ORDERS-S10,Orders-Eng,5,Done,2026-01-01,2026-01-16
+ORDERS-1116,Migrate order history to v3 schema,ORDERS-S10,Orders-Eng,5,Done,2025-12-31,2026-01-10
+ORDERS-1117,Improve tracing on checkout-api - follow up,ORDERS-S10,Orders-Eng,3,Done,2026-01-05,2026-01-18
+ORDERS-1118,Surface partial-shipment status in UI (part 2),ORDERS-S10,Orders-Eng,1,Done,2026-01-04,2026-01-11
+ORDERS-1119,Add retries to payment authorization (part 2),ORDERS-S10,Orders-Eng,5,Done,2025-12-31,2026-01-10
+ORDERS-1120,Refactor cart pricing engine - follow up,ORDERS-S10,Orders-Eng,3,Done,2026-01-03,2026-01-08
+ORDERS-1121,Wire up shipping rate cache - polish,ORDERS-S10,Orders-Eng,5,Done,2026-01-02,2026-01-18
+ORDERS-1122,Add idempotency key to checkout API,ORDERS-S10,Orders-Eng,5,Done,2026-01-01,2026-01-14
+ORDERS-1123,Refactor cart pricing engine (part 2),ORDERS-S10,Orders-Eng,8,Done,2025-12-31,2026-01-11
+ORDERS-1124,Refactor cart pricing engine - polish,ORDERS-S10,Orders-Eng,1,Done,2025-12-31,2026-01-16
+ORDERS-1125,Add retries to payment authorization - polish,ORDERS-S10,Orders-Eng,13,Done,2026-01-03,2026-01-16
+ORDERS-1126,Reduce N+1 queries in order list [added mid-sprint],ORDERS-S10,Orders-Eng,1,Done,2026-01-13,2026-01-12
+ORDERS-1127,Wire up shipping rate cache - polish [added mid-sprint],ORDERS-S10,Orders-Eng,2,Done,2026-01-11,2026-01-14
+ORDERS-1128,Wire up shipping rate cache [added mid-sprint],ORDERS-S10,Orders-Eng,5,Done,2026-01-06,2026-01-12
+ORDERS-1129,Backfill missing tax_class on legacy orders - polish [added mid-sprint],ORDERS-S10,Orders-Eng,3,In Progress,2026-01-14,
+ORDERS-1130,Surface partial-shipment status in UI (part 2),ORDERS-S11,Orders-Eng,5,Done,2026-01-15,2026-01-28
+ORDERS-1131,Surface partial-shipment status in UI - polish,ORDERS-S11,Orders-Eng,5,Done,2026-01-15,2026-01-25
+ORDERS-1132,Fix race condition in inventory reservation (part 4),ORDERS-S11,Orders-Eng,2,To Do,2026-01-19,
+ORDERS-1133,Add idempotency key to checkout API,ORDERS-S11,Orders-Eng,5,Done,2026-01-15,2026-01-27
+ORDERS-1134,Surface partial-shipment status in UI - follow up,ORDERS-S11,Orders-Eng,13,Done,2026-01-19,2026-01-23
+ORDERS-1135,Fix race condition in inventory reservation (part 3),ORDERS-S11,Orders-Eng,5,Done,2026-01-16,2026-01-28
+ORDERS-1136,Migrate order history to v3 schema - follow up,ORDERS-S11,Orders-Eng,8,To Do,2026-01-18,
+ORDERS-1137,Refactor cart pricing engine - follow up [added mid-sprint],ORDERS-S11,Orders-Eng,3,To Do,2026-01-25,
+ORDERS-1138,Migrate order history to v3 schema - polish [added mid-sprint],ORDERS-S11,Orders-Eng,5,To Do,2026-01-29,
+ORDERS-1139,Surface partial-shipment status in UI (part 3),ORDERS-S12,Orders-Eng,8,Done,2026-01-29,2026-02-10
+ORDERS-1140,Refactor cart pricing engine - polish,ORDERS-S12,Orders-Eng,5,Done,2026-01-29,2026-02-10
+ORDERS-1141,Migrate order history to v3 schema,ORDERS-S12,Orders-Eng,8,To Do,2026-01-30,
+ORDERS-1142,Add idempotency key to checkout API,ORDERS-S12,Orders-Eng,3,In Progress,2026-01-29,
+ORDERS-1143,Migrate order history to v3 schema - polish,ORDERS-S12,Orders-Eng,13,Done,2026-02-02,2026-02-10
+ORDERS-1144,Add idempotency key to checkout API - polish,ORDERS-S12,Orders-Eng,5,Done,2026-01-31,2026-02-10
+ORDERS-1145,Backfill missing tax_class on legacy orders,ORDERS-S12,Orders-Eng,8,Done,2026-01-28,2026-02-11
+ORDERS-1146,Fix race condition in inventory reservation [added mid-sprint],ORDERS-S12,Orders-Eng,2,Done,2026-02-13,2026-02-08
+ORDERS-1147,Add idempotency key to checkout API (part 3) [added mid-sprint],ORDERS-S12,Orders-Eng,3,To Do,2026-02-04,
+ORDERS-1148,Wire up shipping rate cache - follow up [added mid-sprint],ORDERS-S12,Orders-Eng,3,Done,2026-02-03,2026-02-04
+PAY-1001,Tokenise stored cards via new vault (part 2),PAY-S01,Payments-Eng,3,Done,2025-08-31,2025-09-12
+PAY-1002,Fix chargeback webhook idempotency (part 3),PAY-S01,Payments-Eng,2,To Do,2025-08-28,
+PAY-1003,Stripe API version bump,PAY-S01,Payments-Eng,5,Done,2025-08-29,2025-09-10
+PAY-1004,Add Klarna provider adapter - follow up,PAY-S01,Payments-Eng,13,Done,2025-08-30,2025-09-05
+PAY-1005,Add fraud score field to payment events (part 3),PAY-S01,Payments-Eng,5,To Do,2025-08-27,
+PAY-1006,Migrate off deprecated SEPA endpoint - follow up,PAY-S01,Payments-Eng,8,Done,2025-08-29,2025-09-09
+PAY-1007,Stripe API version bump,PAY-S01,Payments-Eng,5,To Do,2025-09-01,
+PAY-1008,Fix chargeback webhook idempotency - follow up [added mid-sprint],PAY-S01,Payments-Eng,5,Done,2025-09-13,2025-09-07
+PAY-1009,Tokenise stored cards via new vault [added mid-sprint],PAY-S01,Payments-Eng,2,Done,2025-09-12,2025-09-07
+PAY-1010,Settle currency rounding on EUR payouts (part 4) [added mid-sprint],PAY-S01,Payments-Eng,1,In Progress,2025-09-06,
+PAY-1011,Tokenise stored cards via new vault (part 2) [added mid-sprint],PAY-S01,Payments-Eng,1,Done,2025-09-06,2025-09-09
+PAY-1012,Tokenise stored cards via new vault - polish,PAY-S02,Payments-Eng,8,Done,2025-09-11,2025-09-21
+PAY-1013,Add fraud score field to payment events (part 2),PAY-S02,Payments-Eng,5,To Do,2025-09-10,
+PAY-1014,Document the 3DS retry matrix,PAY-S02,Payments-Eng,5,Done,2025-09-10,2025-09-23
+PAY-1015,Add fraud score field to payment events - follow up,PAY-S02,Payments-Eng,8,Done,2025-09-15,2025-09-18
+PAY-1016,Fix chargeback webhook idempotency,PAY-S02,Payments-Eng,8,In Progress,2025-09-10,
+PAY-1017,Add fraud score field to payment events - follow up,PAY-S02,Payments-Eng,8,Done,2025-09-11,2025-09-18
+PAY-1018,Stripe API version bump [added mid-sprint],PAY-S02,Payments-Eng,3,Done,2025-09-17,2025-09-17
+PAY-1019,Add fraud score field to payment events - polish [added mid-sprint],PAY-S02,Payments-Eng,1,In Progress,2025-09-19,
+PAY-1020,Add Klarna provider adapter - polish [added mid-sprint],PAY-S02,Payments-Eng,5,To Do,2025-09-27,
+PAY-1021,Add fraud score field to payment events - follow up,PAY-S03,Payments-Eng,1,Done,2025-09-24,2025-10-08
+PAY-1022,Settle currency rounding on EUR payouts - polish,PAY-S03,Payments-Eng,2,Done,2025-09-24,2025-10-11
+PAY-1023,Add fraud score field to payment events (part 2),PAY-S03,Payments-Eng,5,To Do,2025-09-28,
+PAY-1024,Tokenise stored cards via new vault (part 4),PAY-S03,Payments-Eng,1,In Progress,2025-09-29,
+PAY-1025,Fix chargeback webhook idempotency (part 3),PAY-S03,Payments-Eng,2,Done,2025-09-25,2025-10-04
+PAY-1026,Tokenise stored cards via new vault - follow up,PAY-S03,Payments-Eng,1,In Progress,2025-09-27,
+PAY-1027,Tokenise stored cards via new vault - follow up,PAY-S03,Payments-Eng,3,Done,2025-09-29,2025-10-01
+PAY-1028,Stripe API version bump (part 2),PAY-S03,Payments-Eng,5,Done,2025-09-25,2025-10-03
+PAY-1029,Add fraud score field to payment events - follow up,PAY-S03,Payments-Eng,8,Done,2025-09-25,2025-10-02
+PAY-1030,PSD2 SCA fallback flow - follow up,PAY-S03,Payments-Eng,2,Done,2025-09-26,2025-10-10
+PAY-1031,Add fraud score field to payment events - polish,PAY-S03,Payments-Eng,13,In Progress,2025-09-24,
+PAY-1032,Add Klarna provider adapter (part 3) [added mid-sprint],PAY-S03,Payments-Eng,1,In Progress,2025-10-07,
+PAY-1033,Migrate off deprecated SEPA endpoint - follow up [added mid-sprint],PAY-S03,Payments-Eng,1,Done,2025-10-02,2025-10-11
+PAY-1034,Document the 3DS retry matrix - polish [added mid-sprint],PAY-S03,Payments-Eng,3,Done,2025-10-09,2025-10-08
+PAY-1035,Document the 3DS retry matrix (part 4) [added mid-sprint],PAY-S03,Payments-Eng,1,Done,2025-10-11,2025-10-11
+PAY-1036,Add fraud score field to payment events - polish [added mid-sprint],PAY-S03,Payments-Eng,3,In Progress,2025-10-07,
+PAY-1037,Settle currency rounding on EUR payouts - polish,PAY-S04,Payments-Eng,8,Done,2025-10-10,2025-10-19
+PAY-1038,Add Klarna provider adapter - follow up,PAY-S04,Payments-Eng,2,In Progress,2025-10-13,
+PAY-1039,Document the 3DS retry matrix,PAY-S04,Payments-Eng,3,Done,2025-10-09,2025-10-23
+PAY-1040,Refund workflow for partial captures,PAY-S04,Payments-Eng,8,To Do,2025-10-11,
+PAY-1041,Migrate off deprecated SEPA endpoint (part 4),PAY-S04,Payments-Eng,5,Done,2025-10-09,2025-10-16
+PAY-1042,Settle currency rounding on EUR payouts - follow up,PAY-S04,Payments-Eng,3,Done,2025-10-08,2025-10-16
+PAY-1043,Document the 3DS retry matrix [added mid-sprint],PAY-S04,Payments-Eng,1,Done,2025-10-18,2025-10-21
+PAY-1044,Tokenise stored cards via new vault - follow up [added mid-sprint],PAY-S04,Payments-Eng,5,In Progress,2025-10-24,
+PAY-1045,Migrate off deprecated SEPA endpoint - polish,PAY-S05,Payments-Eng,8,Done,2025-10-27,2025-10-31
+PAY-1046,Add Klarna provider adapter (part 4),PAY-S05,Payments-Eng,2,Done,2025-10-26,2025-10-29
+PAY-1047,Settle currency rounding on EUR payouts - follow up,PAY-S05,Payments-Eng,8,Done,2025-10-24,2025-10-31
+PAY-1048,PSD2 SCA fallback flow,PAY-S05,Payments-Eng,2,Done,2025-10-27,2025-11-07
+PAY-1049,Migrate off deprecated SEPA endpoint - polish,PAY-S05,Payments-Eng,5,Done,2025-10-24,2025-11-05
+PAY-1050,Settle currency rounding on EUR payouts,PAY-S05,Payments-Eng,5,Done,2025-10-26,2025-10-30
+PAY-1051,Document the 3DS retry matrix - follow up,PAY-S05,Payments-Eng,5,Done,2025-10-22,2025-11-05
+PAY-1052,PSD2 SCA fallback flow (part 2) [added mid-sprint],PAY-S05,Payments-Eng,1,Done,2025-10-31,2025-11-07
+PAY-1053,Stripe API version bump [added mid-sprint],PAY-S05,Payments-Eng,3,To Do,2025-10-31,
+PAY-1054,Refund workflow for partial captures (part 4) [added mid-sprint],PAY-S05,Payments-Eng,1,In Progress,2025-11-04,
+PAY-1055,Add Klarna provider adapter [added mid-sprint],PAY-S05,Payments-Eng,5,To Do,2025-11-05,
+PAY-1056,Migrate off deprecated SEPA endpoint - polish,PAY-S06,Payments-Eng,1,To Do,2025-11-07,
+PAY-1057,Settle currency rounding on EUR payouts - polish,PAY-S06,Payments-Eng,8,Done,2025-11-08,2025-11-12
+PAY-1058,Fix chargeback webhook idempotency - polish,PAY-S06,Payments-Eng,8,Done,2025-11-10,2025-11-13
+PAY-1059,Fix chargeback webhook idempotency (part 3),PAY-S06,Payments-Eng,2,To Do,2025-11-07,
+PAY-1060,Document the 3DS retry matrix - follow up,PAY-S06,Payments-Eng,2,Done,2025-11-06,2025-11-20
+PAY-1061,Tokenise stored cards via new vault,PAY-S06,Payments-Eng,8,To Do,2025-11-05,
+PAY-1062,Tokenise stored cards via new vault,PAY-S06,Payments-Eng,3,Done,2025-11-08,2025-11-21
+PAY-1063,Migrate off deprecated SEPA endpoint - follow up,PAY-S06,Payments-Eng,3,Done,2025-11-05,2025-11-21
+PAY-1064,Add fraud score field to payment events - follow up,PAY-S06,Payments-Eng,8,Done,2025-11-09,2025-11-19
+PAY-1065,Add Klarna provider adapter - polish [added mid-sprint],PAY-S06,Payments-Eng,3,Done,2025-11-20,2025-11-20
+PAY-1066,Add Klarna provider adapter [added mid-sprint],PAY-S06,Payments-Eng,3,Done,2025-11-11,2025-11-16
+PAY-1067,Migrate off deprecated SEPA endpoint [added mid-sprint],PAY-S06,Payments-Eng,5,Done,2025-11-20,2025-11-19
+PAY-1068,Tokenise stored cards via new vault - polish,PAY-S07,Payments-Eng,5,Done,2025-11-22,2025-12-04
+PAY-1069,Tokenise stored cards via new vault (part 2),PAY-S07,Payments-Eng,2,In Progress,2025-11-22,
+PAY-1070,Tokenise stored cards via new vault - follow up,PAY-S07,Payments-Eng,13,Done,2025-11-21,2025-12-05
+PAY-1071,Migrate off deprecated SEPA endpoint - follow up,PAY-S07,Payments-Eng,5,Done,2025-11-21,2025-12-01
+PAY-1072,Refund workflow for partial captures - follow up,PAY-S07,Payments-Eng,2,Done,2025-11-22,2025-12-06
+PAY-1073,Tokenise stored cards via new vault - follow up,PAY-S07,Payments-Eng,3,Done,2025-11-22,2025-12-06
+PAY-1074,Stripe API version bump - polish,PAY-S07,Payments-Eng,8,Done,2025-11-23,2025-11-27
+PAY-1075,Document the 3DS retry matrix - polish [added mid-sprint],PAY-S07,Payments-Eng,3,To Do,2025-11-27,
+PAY-1076,Tokenise stored cards via new vault - follow up [added mid-sprint],PAY-S07,Payments-Eng,5,Done,2025-11-30,2025-11-30
+PAY-1077,Stripe API version bump,PAY-S08,Payments-Eng,5,In Progress,2025-12-07,
+PAY-1078,Tokenise stored cards via new vault (part 2),PAY-S08,Payments-Eng,8,Done,2025-12-04,2025-12-16
+PAY-1079,Settle currency rounding on EUR payouts (part 4),PAY-S08,Payments-Eng,3,Done,2025-12-03,2025-12-16
+PAY-1080,Add fraud score field to payment events (part 2),PAY-S08,Payments-Eng,13,Done,2025-12-04,2025-12-21
+PAY-1081,Migrate off deprecated SEPA endpoint - polish,PAY-S08,Payments-Eng,5,In Progress,2025-12-05,
+PAY-1082,Tokenise stored cards via new vault (part 2),PAY-S08,Payments-Eng,5,Done,2025-12-05,2025-12-16
+PAY-1083,Document the 3DS retry matrix [added mid-sprint],PAY-S08,Payments-Eng,3,To Do,2025-12-09,
+PAY-1084,Document the 3DS retry matrix - polish [added mid-sprint],PAY-S08,Payments-Eng,3,In Progress,2025-12-10,
+PAY-1085,PSD2 SCA fallback flow [added mid-sprint],PAY-S08,Payments-Eng,1,To Do,2025-12-12,
+PAY-1086,Add Klarna provider adapter (part 3) [added mid-sprint],PAY-S08,Payments-Eng,3,Done,2025-12-17,2025-12-16
+PAY-1087,Tokenise stored cards via new vault,PAY-S09,Payments-Eng,8,To Do,2025-12-22,
+PAY-1088,Add fraud score field to payment events,PAY-S09,Payments-Eng,5,Done,2025-12-19,2025-12-26
+PAY-1089,Document the 3DS retry matrix - polish,PAY-S09,Payments-Eng,2,Done,2025-12-22,2025-12-26
+PAY-1090,PSD2 SCA fallback flow - polish,PAY-S09,Payments-Eng,2,Done,2025-12-20,2025-12-25
+PAY-1091,Migrate off deprecated SEPA endpoint,PAY-S09,Payments-Eng,13,Done,2025-12-22,2025-12-31
+PAY-1092,Stripe API version bump [added mid-sprint],PAY-S09,Payments-Eng,5,Done,2026-01-01,2025-12-26
+PAY-1093,Tokenise stored cards via new vault [added mid-sprint],PAY-S09,Payments-Eng,5,Done,2025-12-28,2025-12-30
+PAY-1094,Document the 3DS retry matrix,PAY-S10,Payments-Eng,8,To Do,2026-01-05,
+PAY-1095,Settle currency rounding on EUR payouts,PAY-S10,Payments-Eng,8,Done,2026-01-02,2026-01-13
+PAY-1096,Add Klarna provider adapter - follow up,PAY-S10,Payments-Eng,8,Done,2026-01-05,2026-01-18
+PAY-1097,Tokenise stored cards via new vault - polish,PAY-S10,Payments-Eng,3,Done,2026-01-05,2026-01-12
+PAY-1098,Add Klarna provider adapter - polish,PAY-S10,Payments-Eng,13,Done,2025-12-31,2026-01-09
+PAY-1099,PSD2 SCA fallback flow - follow up [added mid-sprint],PAY-S10,Payments-Eng,1,Done,2026-01-10,2026-01-10
+PAY-1100,Stripe API version bump (part 2) [added mid-sprint],PAY-S10,Payments-Eng,5,To Do,2026-01-12,
+PAY-1101,Settle currency rounding on EUR payouts [added mid-sprint],PAY-S10,Payments-Eng,3,In Progress,2026-01-11,
+PAY-1102,Settle currency rounding on EUR payouts - polish,PAY-S11,Payments-Eng,8,Done,2026-01-16,2026-01-27
+PAY-1103,Add Klarna provider adapter - polish,PAY-S11,Payments-Eng,13,To Do,2026-01-17,
+PAY-1104,Document the 3DS retry matrix - follow up,PAY-S11,Payments-Eng,2,Done,2026-01-16,2026-01-23
+PAY-1105,Stripe API version bump - polish,PAY-S11,Payments-Eng,2,Done,2026-01-19,2026-01-25
+PAY-1106,PSD2 SCA fallback flow - follow up,PAY-S11,Payments-Eng,3,Done,2026-01-14,2026-01-28
+PAY-1107,Add Klarna provider adapter - polish,PAY-S11,Payments-Eng,8,Done,2026-01-17,2026-01-21
+PAY-1108,PSD2 SCA fallback flow - polish [added mid-sprint],PAY-S11,Payments-Eng,3,To Do,2026-01-28,
+PAY-1109,Settle currency rounding on EUR payouts - polish [added mid-sprint],PAY-S11,Payments-Eng,1,Done,2026-01-22,2026-01-31
+PAY-1110,Add fraud score field to payment events - follow up [added mid-sprint],PAY-S11,Payments-Eng,5,Done,2026-01-20,2026-01-31
+PAY-1111,Refund workflow for partial captures - follow up,PAY-S12,Payments-Eng,2,Done,2026-01-29,2026-02-09
+PAY-1112,Add fraud score field to payment events - polish,PAY-S12,Payments-Eng,5,Done,2026-02-02,2026-02-06
+PAY-1113,Fix chargeback webhook idempotency - follow up,PAY-S12,Payments-Eng,2,To Do,2026-01-31,
+PAY-1114,Add fraud score field to payment events - polish,PAY-S12,Payments-Eng,13,Done,2026-02-01,2026-02-05
+PAY-1115,Settle currency rounding on EUR payouts,PAY-S12,Payments-Eng,2,To Do,2026-01-28,
+PAY-1116,Tokenise stored cards via new vault (part 3),PAY-S12,Payments-Eng,5,To Do,2026-01-31,
+PAY-1117,Add fraud score field to payment events - follow up,PAY-S12,Payments-Eng,2,In Progress,2026-02-01,
+PAY-1118,Migrate off deprecated SEPA endpoint,PAY-S12,Payments-Eng,8,To Do,2026-01-30,
+PAY-1119,Document the 3DS retry matrix - polish [added mid-sprint],PAY-S12,Payments-Eng,3,To Do,2026-02-09,
+PAY-1120,Add Klarna provider adapter - polish [added mid-sprint],PAY-S12,Payments-Eng,5,Done,2026-02-04,2026-02-09

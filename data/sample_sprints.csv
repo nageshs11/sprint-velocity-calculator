@@ -1,0 +1,25 @@
+sprint_id,name,team,start_date,end_date,goal
+ORDERS-S01,Orders-Eng Sprint 1,Orders-Eng,2025-09-01,2025-09-14,Hit 52 points across Orders-Eng commitments
+ORDERS-S02,Orders-Eng Sprint 2,Orders-Eng,2025-09-15,2025-09-28,Hit 43 points across Orders-Eng commitments
+ORDERS-S03,Orders-Eng Sprint 3,Orders-Eng,2025-09-29,2025-10-12,Hit 46 points across Orders-Eng commitments
+ORDERS-S04,Orders-Eng Sprint 4,Orders-Eng,2025-10-13,2025-10-26,Hit 53 points across Orders-Eng commitments
+ORDERS-S05,Orders-Eng Sprint 5,Orders-Eng,2025-10-27,2025-11-09,Hit 54 points across Orders-Eng commitments
+ORDERS-S06,Orders-Eng Sprint 6,Orders-Eng,2025-11-10,2025-11-23,Hit 52 points across Orders-Eng commitments
+ORDERS-S07,Orders-Eng Sprint 7,Orders-Eng,2025-11-24,2025-12-07,Hit 48 points across Orders-Eng commitments
+ORDERS-S08,Orders-Eng Sprint 8,Orders-Eng,2025-12-08,2025-12-21,Hit 48 points across Orders-Eng commitments
+ORDERS-S09,Orders-Eng Sprint 9,Orders-Eng,2025-12-22,2026-01-04,Hit 52 points across Orders-Eng commitments
+ORDERS-S10,Orders-Eng Sprint 10,Orders-Eng,2026-01-05,2026-01-18,Hit 51 points across Orders-Eng commitments
+ORDERS-S11,Orders-Eng Sprint 11,Orders-Eng,2026-01-19,2026-02-01,Hit 42 points across Orders-Eng commitments
+ORDERS-S12,Orders-Eng Sprint 12,Orders-Eng,2026-02-02,2026-02-15,Hit 47 points across Orders-Eng commitments
+PAY-S01,Payments-Eng Sprint 1,Payments-Eng,2025-09-01,2025-09-14,Hit 37 points across Payments-Eng commitments
+PAY-S02,Payments-Eng Sprint 2,Payments-Eng,2025-09-15,2025-09-28,Hit 41 points across Payments-Eng commitments
+PAY-S03,Payments-Eng Sprint 3,Payments-Eng,2025-09-29,2025-10-12,Hit 32 points across Payments-Eng commitments
+PAY-S04,Payments-Eng Sprint 4,Payments-Eng,2025-10-13,2025-10-26,Hit 27 points across Payments-Eng commitments
+PAY-S05,Payments-Eng Sprint 5,Payments-Eng,2025-10-27,2025-11-09,Hit 34 points across Payments-Eng commitments
+PAY-S06,Payments-Eng Sprint 6,Payments-Eng,2025-11-10,2025-11-23,Hit 37 points across Payments-Eng commitments
+PAY-S07,Payments-Eng Sprint 7,Payments-Eng,2025-11-24,2025-12-07,Hit 38 points across Payments-Eng commitments
+PAY-S08,Payments-Eng Sprint 8,Payments-Eng,2025-12-08,2025-12-21,Hit 39 points across Payments-Eng commitments
+PAY-S09,Payments-Eng Sprint 9,Payments-Eng,2025-12-22,2026-01-04,Hit 24 points across Payments-Eng commitments
+PAY-S10,Payments-Eng Sprint 10,Payments-Eng,2026-01-05,2026-01-18,Hit 40 points across Payments-Eng commitments
+PAY-S11,Payments-Eng Sprint 11,Payments-Eng,2026-01-19,2026-02-01,Hit 35 points across Payments-Eng commitments
+PAY-S12,Payments-Eng Sprint 12,Payments-Eng,2026-02-02,2026-02-15,Hit 38 points across Payments-Eng commitments
