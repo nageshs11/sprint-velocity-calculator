@@ -9,10 +9,16 @@ from __future__ import annotations
 
 import pandas as pd
 
+DELIVERED_STATUSES = {"Done", "Closed", "Resolved"}
+
+
+def _is_delivered(series: pd.Series) -> pd.Series:
+    return series.astype(str).str.strip().isin(DELIVERED_STATUSES)
+
 
 def velocity_per_sprint(issues: pd.DataFrame) -> pd.DataFrame:
-    """Delivered story points per sprint (status == 'Done')."""
-    done = issues[issues["status"] == "Done"]
+    """Delivered story points per sprint (Done / Closed / Resolved)."""
+    done = issues[_is_delivered(issues["status"])]
     out = done.groupby(["team", "sprint_id"], as_index=False)["story_points"].sum()
     return out.rename(columns={"story_points": "delivered_points"})
 
@@ -32,7 +38,7 @@ def added_mid_sprint_per_sprint(issues: pd.DataFrame) -> pd.DataFrame:
 
 def throughput_per_sprint(issues: pd.DataFrame) -> pd.DataFrame:
     """Number of issues completed per sprint."""
-    done = issues[issues["status"] == "Done"]
+    done = issues[_is_delivered(issues["status"])]
     out = done.groupby(["team", "sprint_id"], as_index=False).size()
     return out.rename(columns={"size": "throughput"})
 
